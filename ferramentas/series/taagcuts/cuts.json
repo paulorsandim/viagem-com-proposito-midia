@@ -1,0 +1,458 @@
+{
+ "c3": {
+  "hook": [
+   "MARCAMOS O ASSENTO",
+   "E SEPARARAM A GENTE"
+  ],
+  "end": 58.0,
+  "subs": [
+   [
+    0.39,
+    6.65,
+    "A primeira impressão tem sido até positiva com relação à aeronave. Bastante nova, espaçosa."
+   ],
+   [
+    7.21,
+    15.07,
+    "Mas uma experiência ruim desde o início foi terem nos colocado separados. Eu e a Fernanda vamos viajar"
+   ],
+   [
+    15.94,
+    22.01,
+    "um à frente do outro, não um do lado do outro. Por quê? Porque na hora do check-in, que não é"
+   ],
+   [
+    22.21,
+    33.4,
+    "online, a moça acabou nos distraindo com a bagagem e não percebemos que o nosso pedido de ficar lado a lado não foi atendido. Nos colocaram em poltronas diferentes."
+   ],
+   [
+    33.73,
+    38.31,
+    "Isso não foi legal, mas vamos fazer desse limão uma limonada."
+   ],
+   [
+    38.98,
+    45.08,
+    "Nós já tínhamos escolhido pela internet exatamente os assentos em que queríamos viajar."
+   ],
+   [
+    45.67,
+    51.97,
+    "Mas não adianta nada: na hora do embarque, são eles que escolhem e colocam de forma aleatória."
+   ],
+   [
+    52.58,
+    55.5,
+    "Então fizemos do limão uma limonada."
+   ]
+  ],
+  "callouts": [
+   [
+    40,
+    51.9,
+    [
+     "Assento marcado na compra",
+     "não garante o lugar no embarque"
+    ]
+   ]
+  ],
+  "sq_bottom": true,
+  "sq_cards": [
+   [
+    14.2,
+    23.3,
+    "DICA 3/8",
+    "Confira o assento no balcão do check-in"
+   ]
+  ]
+ },
+ "c4": {
+  "hook": [
+   "A COMPANHIA SEM",
+   "CHECK-IN ONLINE"
+  ],
+  "end": 74.0,
+  "subs": [
+   [
+    0.1,
+    6.14,
+    "Toda viagem começa no primeiro passo. O nosso foi aqui em Guarulhos, com o Dreamliner já no pátio."
+   ],
+   [
+    6.21,
+    10.98,
+    "Só faltava uma etapa. Na TAAG, ela ainda não dá pra fazer pelo celular."
+   ],
+   [
+    12.68,
+    20.19,
+    "Aqui na TAAG não temos a opção do check-in online. É só presencial, e a fila fica assim."
+   ],
+   [
+    20.26,
+    29.63,
+    "Chegamos aqui às 2h10. Vamos ver até que horas vamos conseguir concluir esse check-in."
+   ],
+   [
+    30.09,
+    36.38,
+    "É simples, é prático. Até então tudo bem, o pessoal atendendo a gente muito bem."
+   ],
+   [
+    36.45,
+    44.5,
+    "Daqui em diante vamos mostrar tudo pra vocês. Será que vamos conseguir embarcar com as malas sem despachar?"
+   ],
+   [
+    49.19,
+    55.93,
+    "O check-in da TAAG em Guarulhos fica no Terminal 2. Como não tem versão online, todo mundo passa por essa fila."
+   ],
+   [
+    58.18,
+    63.43,
+    "De volta à fila: será que a gente embarcou sem despachar?"
+   ],
+   [
+    64.13,
+    71.04,
+    "Foi bem rápido. São 2h40: 30 minutos aguardando."
+   ],
+   [
+    71.4,
+    74.0,
+    "É só chegar antes que dá tudo certo."
+   ]
+  ],
+  "callouts": [
+   [
+    12,
+    17.9,
+    [
+     "Paulo Sandim · @paulorsandim",
+     "Fernanda Cruz · @eu.fernandacruz"
+    ]
+   ],
+   [
+    19,
+    26.9,
+    [
+     "Sem check-in online",
+     "(setembro de 2026)"
+    ]
+   ],
+   [
+    68,
+    72.9,
+    [
+     "Fila do check-in: cerca de 30 minutos"
+    ]
+   ]
+  ],
+  "sq_cards": [
+   [
+    27.8,
+    36.9,
+    "DICA 2/8",
+    "Não tem check-in online: chegue cedo"
+   ]
+  ],
+  "sq_bottom": true
+ },
+ "c5": {
+  "hook": [
+   "DÁ PARA SAIR DO AEROPORTO",
+   "NA ESCALA EM LUANDA"
+  ],
+  "end": 59.0,
+  "subs": [
+   [
+    1.29,
+    4.45,
+    "Pousamos em Luanda praticamente às 6 da manhã."
+   ],
+   [
+    4.74,
+    7.14,
+    "Lá são 4 horas a mais que em Brasília."
+   ],
+   [
+    7.43,
+    10.18,
+    "Fica a dica pra quem quer sair do aeroporto na escala:"
+   ],
+   [
+    10.57,
+    14.02,
+    "a imigração pede o Certificado Internacional de Vacinação,"
+   ],
+   [
+    14.25,
+    17.8,
+    "o CIVP, com a vacina contra a febre amarela."
+   ],
+   [
+    28.9,
+    33.8,
+    "Na viagem saindo de Guarulhos para Angola, a gente tinha"
+   ],
+   [
+    34.34,
+    40.25,
+    "quase o dia todo, e foi proposital: pra passear por Angola e conhecer Luanda, a capital."
+   ],
+   [
+    40.45,
+    46.49,
+    "O que nós fizemos? Literalmente desembarcamos e saímos"
+   ],
+   [
+    46.57,
+    52.7,
+    "do aeroporto. Uma mala nossa ficou, só vamos pegar em Lisboa."
+   ],
+   [
+    52.77,
+    59.0,
+    "Fomos passear. Agora a gente volta, porque o nosso voo é mais tarde."
+   ]
+  ],
+  "callouts": [
+   [
+    6,
+    10.9,
+    [
+     "Luanda: 4 horas a mais que Brasília"
+    ]
+   ],
+   [
+    11,
+    21.3,
+    [
+     "Quem sai do Brasil precisa",
+     "do certificado (CIVP)"
+    ]
+   ],
+   [
+    37,
+    44.9,
+    [
+     "Aeroporto a 40 km do centro:",
+     "1 hora ou mais de carro"
+    ]
+   ],
+   [
+    46,
+    52.9,
+    [
+     "Uma mala despachada",
+     "direto até Lisboa"
+    ]
+   ],
+   [
+    54,
+    59,
+    [
+     "Brasileiros: sem visto até 30 dias.",
+     "Leve passaporte e certificado de febre amarela"
+    ]
+   ]
+  ],
+  "sq_bottom": true,
+  "sq_cards": [
+   [
+    11.2,
+    21.3,
+    "DICA 5/8",
+    "Febre amarela: vacina 10 dias antes"
+   ],
+   [
+    29.2,
+    36.8,
+    "DICA 6/8",
+    "Escala longa: dá para conhecer Luanda"
+   ],
+   [
+    45.7,
+    53.3,
+    "DICA 7/8",
+    "Despache a mala até o destino final"
+   ]
+  ]
+ },
+ "c6": {
+  "hook": [
+   "O DREAMLINER DA TAAG",
+   "POR DENTRO"
+  ],
+  "end": 31.0,
+  "subs": [
+   [
+    0.77,
+    5.99,
+    "Esse é o Boeing 787 Dreamliner, um dos aviões mais modernos da Boeing."
+   ],
+   [
+    6.41,
+    10.41,
+    "A TAAG passou a usá-lo nessa rota em 2025."
+   ],
+   [
+    10.82,
+    13.45,
+    "Na executiva, as poltronas viram cama."
+   ],
+   [
+    13.99,
+    17.73,
+    "Nós fomos na econômica: nove assentos por fileira,"
+   ],
+   [
+    18.02,
+    24.93,
+    "três de cada lado e três no meio. E o que deixou o clima mais gostoso no começo e no fim da viagem"
+   ],
+   [
+    25.7,
+    30.5,
+    "foi a música que a TAAG toca no avião. Já nos leva a sentir a África."
+   ]
+  ],
+  "callouts": [
+   [
+    1,
+    8.9,
+    [
+     "Econômica: 3 assentos + 3 + 3"
+    ]
+   ],
+   [
+    11,
+    14.9,
+    [
+     "Classe executiva da TAAG",
+     "(não foi a nossa)"
+    ]
+   ]
+  ],
+  "sq_bottom": true
+ },
+ "c7": {
+  "hook": [
+   "NOSSAS MALAS APARECERAM",
+   "NO MAPA DA SUÍÇA"
+  ],
+  "end": 25.0,
+  "subs": [
+   [
+    0.26,
+    4.23,
+    "Ir só com mala de mão é o que muita gente quer. E faz sentido."
+   ],
+   [
+    4.77,
+    9.16,
+    "Quase 4 em cada 10 problemas com bagagem acontecem em conexões."
+   ],
+   [
+    9.73,
+    13.99,
+    "Por isso, cada mala nossa, de mão e despachada, levou um ACHEI."
+   ],
+   [
+    14.79,
+    17.89,
+    "Na Suíça, a quase 2.700 metros de altitude,"
+   ],
+   [
+    18.21,
+    21.67,
+    "a gente abriu o aplicativo e viu as malas no quarto do hotel em Lucerna."
+   ],
+   [
+    22.66,
+    24.9,
+    "O ACHEI, da Assistrack, é uma empresa nossa."
+   ]
+  ],
+  "src": "src_c7.mp4",
+  "sq_panels": [
+   [
+    9.17,
+    14.77,
+    "sqpanel1.png"
+   ],
+   [
+    20.57,
+    25.0,
+    "sqpanel2.png"
+   ]
+  ]
+ },
+ "c2": {
+  "hook": [
+   "COMIDA DE BORDO DA TAAG:",
+   "APROVADA?"
+  ],
+  "end": 80.8,
+  "subs": [
+   [
+    0.49,
+    3.88,
+    "Hora da refeição! O nosso jantar."
+   ],
+   [
+    5.45,
+    11.84,
+    "Chegou aqui a opção de janta: um pão, um biscoitinho, sobremesa."
+   ],
+   [
+    15.59,
+    21.38,
+    "Agora, gente, a surpresa. Olha aí: a moqueca."
+   ],
+   [
+    23.11,
+    26.6,
+    "E a carne com legumes."
+   ],
+   [
+    27.08,
+    33.8,
+    "Só que o que acontece? O Paulo foi o último. Não tinha pra todo mundo."
+   ],
+   [
+    34.21,
+    37.86,
+    "Refrigerante zero já tinha acabado."
+   ],
+   [
+    45.13,
+    47.72,
+    "Acabou, e aí você fica sem."
+   ],
+   [
+    50.73,
+    54.21,
+    "E aí, tá gostoso? O que você achou?"
+   ],
+   [
+    54.44,
+    60.48,
+    "A Fernanda comeu a moqueca, achou maravilhosa, gostou bastante."
+   ],
+   [
+    61.7,
+    70.52,
+    "Ela falou que é muito boa. A carne, eu gostei muito: carne cozida, um tempero muito bom."
+   ],
+   [
+    77.25,
+    79.43,
+    "Estava muito boa mesmo."
+   ]
+  ],
+  "src": "src_c2.mp4"
+ }
+}

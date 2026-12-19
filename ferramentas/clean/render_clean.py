@@ -105,6 +105,14 @@ for i,(a,b) in enumerate(shots):
     for m,m2,sd in merged:
         c=L_ if sd=='left' else R_; plan.append((m,m2,clampx(c))); prev=c
 shots=[(p[0],p[1]) for p in plan]; xs=[p[2] for p in plan]
+for r0,r1,xc in cfg.get('crop_ranges',[]):
+    np_=[]
+    for a,b,x in zip([p[0] for p in shots],[p[1] for p in shots],xs):
+        if b<=r0 or a>=r1: np_.append((a,b,x)); continue
+        if a<r0: np_.append((a,r0,x))
+        np_.append((max(a,r0),min(b,r1),clampx(xc)))
+        if b>r1: np_.append((r1,b,x))
+    shots=[(a,b) for a,b,_ in np_]; xs=[x for _,_,x in np_]
 json.dump({'shots':shots,'x':xs,'spk':spk},open(D+'shots.json','w'),indent=0)
 
 # ---------- 4. camadas gráficas ----------

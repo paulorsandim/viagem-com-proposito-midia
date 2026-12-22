@@ -1,0 +1,66 @@
+{
+  "edicao": 4,
+  "gerado_em": "2026-12-22T08:10:00-03:00",
+  "modo": "Plano B: só Buffer. YouTube Studio fora (extensão Claude in Chrome sem navegador conectado em 22/12 às 08h00; segunda semana seguida). PC alcançável, sem pasta conectada; histórico lido e salvo via Dropbox.",
+  "janela": {"inicio": "2026-12-15", "fim": "2026-12-21", "obs": "7 dias contínuos à edição 3 (08 a 14/12). Sem Studio: sem CTR, retenção, origens, inscritos nem total do canal."},
+  "semana_anterior": {"inicio": "2026-12-08", "fim": "2026-12-14", "fonte": "2026-12-14 - dados.json"},
+  "alertas": [
+    "Instagram voltou a publicar pela Buffer a partir de 18/12, mas 2 Reels ficaram presos como rascunho e nunca saíram: 15/12 Paris Navigo e 16/12 Pontos e Milhas cadastro do cartão.",
+    "19/12 teaser de Milão travou na Buffer (stuck processing) e foi publicado direto no Instagram às 21h23.",
+    "3 Reels agendados para 27, 28 e 30/12 (PM bônus alto, TAAG sem check-in, Sena) ainda mostram a mensagem antiga de autorização perdida. Conferir na Buffer.",
+    "Correção da edição 3: o Reel do Bernina (08/12 21h40, publicado direto) teve 1.160 views e 550 de alcance; a edição 3 registrou 0 no Instagram porque as métricas estavam congeladas."
+  ],
+  "instagram": {
+    "semana_agregado_buffer": {"posts": 5, "views": 2323, "alcance": 1871, "curtidas": 28, "comentarios": 2, "compartilhamentos": 3, "salvamentos": 0, "seguidores": 0, "eng_pct": 1.87, "tempo_total_min": 363.72, "tempo_medio_s": 9.04, "atualizado": "2026-12-22T02:06Z"},
+    "semana_anterior_corrigida": {"posts": 1, "views": 1160, "alcance": 550, "curtidas": 54, "comentarios": 12, "salvamentos": 1, "seguidores": 1, "eng_pct": 12.55, "obs": "só o Reel do Bernina; métricas vitalícias atualizadas em 22/12"},
+    "posts": [
+      ["2026-12-18", "reel", "TAAG", "Marcamos o assento e separaram a gente", 1382, 1214, 17, 2, 0, 0, 14.65, 62],
+      ["2026-12-19", "reel (nativo)", "Milão", "Teaser: 6 horas em Milão, deu tempo?", 669, 424, 7, 0, 2, 0, 4.21, 13],
+      ["2026-12-19", "story/nativo sem legenda", "Milão", "Lembrete do vídeo", 19, 16, 0, 0, 0, 0, null, null],
+      ["2026-12-20", "reel", "OKX", "Um botão muda quanto dólar você recebe", 105, 88, 3, 0, 1, 0, 6.84, 47],
+      ["2026-12-21", "reel", "Milão", "Pagamos o carro e perdemos a reserva (3h de vida na leitura)", 148, 129, 1, 0, 0, 0, 10.46, 54]
+    ],
+    "colunas_posts": ["data", "tipo", "tema", "post", "views", "alcance", "curtidas", "comentarios", "compartilhamentos", "salvamentos", "tempo_medio_s", "duracao_s"],
+    "nao_publicados": [["2026-12-15", "Paris", "Passe Navigo"], ["2026-12-16", "Pontos e Milhas", "Perdemos pontos por não cadastrar o cartão"]]
+  },
+  "youtube_buffer": {
+    "fonte": "Buffer list_posts, métricas vitalícias por post, atualizadas em 2026-12-22 07:51 UTC",
+    "colunas": ["data", "tipo", "tema", "post", "views", "curtidas", "comentarios", "via"],
+    "semana": [
+      ["2026-12-15", "short", "Paris", "Passe Navigo semanal", 26, 1, 0, "buffer"],
+      ["2026-12-17", "short", "Milão", "Reserva paga, carro perdido", 14, 0, 0, "buffer"],
+      ["2026-12-18", "short", "TAAG", "Assento separado no check-in", 20, 0, 0, "buffer"],
+      ["2026-12-19", "short teaser", "Milão", "Amanhã às 12h no YouTube (nativo)", 365, 5, 0, "nativo"],
+      ["2026-12-20", "longo", "Milão", "6 horas em Milão (lançamento 12h)", 151, 2, 0, "nativo"]
+    ],
+    "longos_vitalicio_atualizado": [
+      ["2026-12-13", "Paris", "Quanto custa Paris para um casal", 3244, 79, 4, "era 264 em 14/12: +2.980"],
+      ["2026-12-08", "Bernina", "Linha do Bernina Chur a Tirano", 1100, 35, 11, "era 494 em 14/12: +606"]
+    ],
+    "shorts_semana_anterior_atualizado": [
+      ["2026-12-08", "TAAG", "Jantar da TAAG", 35],
+      ["2026-12-09", "Paris", "21 anos no Arco do Triunfo", 19],
+      ["2026-12-11", "TAAG", "Escala em Luanda", 366]
+    ]
+  },
+  "resumo": {
+    "shorts_buffer_semana": {"qtd": 3, "views": 60, "media": 20},
+    "shorts_buffer_semana_anterior": {"qtd": 3, "views": 420, "media": 140},
+    "short_nativo_semana": {"qtd": 1, "views": 365},
+    "mesmo_corte_ig_x_yt": {"TAAG assento": [1382, 20], "Milão carro": [148, 14]},
+    "crescimento_longos_na_semana_aprox": {"Paris custo": 2980, "Bernina": 606, "Milão (novo)": 151, "obs": "diferença entre leituras vitalícias de 14/12 e 22/12; inclui 15 a 21/12 e parte de 22/12"}
+  },
+  "temas_semana": {
+    "TAAG": {"views_ig": 1382, "views_yt": 20},
+    "Milão": {"views_ig": 836, "views_yt": 530},
+    "OKX": {"views_ig": 105},
+    "Paris": {"views_yt_short": 26, "longo_custo_crescimento": 2980},
+    "Pontos e Milhas": {"obs": "único post da semana não saiu"}
+  },
+  "limites": [
+    "Sem YouTube Studio pela segunda semana: views da Buffer são vitalícias por post, não da janela.",
+    "Só 1 post (TAAG assento no IG) passa de 1.000 views; o resto é sinal fraco.",
+    "Reel Milão carro lido com 3 horas de vida; longo de Milão com cerca de 41 horas.",
+    "Não há como atribuir origem do tráfego do longo de Paris sem o Studio."
+  ]
+}
